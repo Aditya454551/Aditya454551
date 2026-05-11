@@ -11,7 +11,6 @@ I'm Aditya Raj — Backend Developer & CSE Student 🚀
 ---
 
 ## 🌐 Socials:
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://linkedin.com/in/aditya-raj-b99468326)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://aditya454551.github.io/portfolio/)
